@@ -1,7 +1,7 @@
-Welcome to the music wiki!
+Welcome to the MusicPanel wiki!
 
-# Music Design Documents
+# MusicPanel Design Documents
 
-[Music Live Link]()
+[MusicPanel Live Link]()
 
 + [MVP List](mvp-list)
