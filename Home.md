@@ -5,3 +5,4 @@ Welcome to the MusicPanel wiki!
 [MusicPanel Live Link]()
 
 + [MVP List](mvp-list)
++ [Schema](schema)
