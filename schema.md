@@ -53,7 +53,7 @@
 | `id`                | integer   | not null, primary key          |
 | `text`              | string    | not null                       |
 | `parent_id`         | integer   | not null, indexed, foreign key |
-| `parent_comment_id` | integer   | not null, indexed, foreign key |
+| `parent_comment_id` | integer   | indexed, foreign key           |
 | `author_id`         | integer   | not null, indexed, foreign key |
 | `created_at`        | datetime  | not null                       |
 | `updated_at`        | datetime  | not null                       |
