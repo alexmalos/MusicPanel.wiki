@@ -1,0 +1,29 @@
+## Frontend Routes
++ `/`
+  + `Splash`
++ `/login`
+  + `SessionForm`
++ `/signup`
+  + `SessionForm`
++ `/users/:userId`
+  + `ProfileComponent`
+  + `ReviewIndex`
+    + `ReviewIndexItem`
++ `/reviews`
+  + `ReviewIndex`
+    + `ReviewIndexItem`
++ `/reviews/new`
+  + `ReviewForm`
++ `/reviews/:reviewId`
+  + `ReviewShow`
++ `/reviews/:reviewId/edit`
+  + `ReviewForm`
++ `/lists`
+  + `ListIndex`
+    + `ListIndexItem`
++ `/lists/new`
+  + `ListForm`
++ `/lists/:listId`
+  + `ListShow`
++ `/lists/:listId/edit`
+  + `ListForm`
