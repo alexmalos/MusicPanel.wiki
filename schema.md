@@ -43,7 +43,6 @@
 | `track_count`  | integer   | not null                       |
 | `label`        | string    | not null                       |
 | `duration`     | string    | not null                       |
-| `country`      | string    | not null                       |
 | `explicit`     | boolean   | not null                       |
 | `artist_id`    | integer   | not null, indexed, foreign key |
 | `created_at`   | datetime  | not null                       |
