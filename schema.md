@@ -22,7 +22,6 @@
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
 | `name`       | string    | not null              |
-| `bio`        | text      |                       |
 | `birth_year` | string    |                       |
 | `gender`     | string    |                       |
 | `label`      | string    |                       |
