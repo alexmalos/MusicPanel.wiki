@@ -114,6 +114,7 @@
 |---------------------|-----------|--------------------------------|
 | `id`                | integer   | not null, primary key          |
 | `text`              | text      | not null                       |
+| `parent_type`       | string    | not null                       |
 | `parent_id`         | integer   | not null, indexed, foreign key |
 | `parent_comment_id` | integer   | indexed, foreign key           |
 | `author_id`         | integer   | not null, indexed, foreign key |
