@@ -55,14 +55,15 @@
 + `belongs_to artist`
 
 ## `songs`
-| column name  | data type | details                        |
-|--------------|-----------|--------------------------------|
-| `id`         | integer   | not null, primary key          |
-| `title`      | string    | not null                       |
-| `artist_id`  | integer   | not null, indexed, foreign key |
-| `album_id`   | integer   | not null, indexed, foreign key |
-| `created_at` | datetime  | not null                       |
-| `updated_at` | datetime  | not null                       |
+| column name    | data type | details                        |
+|----------------|-----------|--------------------------------|
+| `id`           | integer   | not null, primary key          |
+| `title`        | string    | not null                       |
+| `track_number` | integer   | not null                       |
+| `artist_id`    | integer   | not null, indexed, foreign key |
+| `album_id`     | integer   | not null, indexed, foreign key |
+| `created_at`   | datetime  | not null                       |
+| `updated_at`   | datetime  | not null                       |
 
 + `has_many reviews`
 + `artist_id` references `artists`
