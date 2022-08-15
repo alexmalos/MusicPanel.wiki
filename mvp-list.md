@@ -1,6 +1,6 @@
 # MVP List
 
-MusicPanel, a clone of [MusicBoard](https://musicboard.app), is a social platform for users to share and discuss their opinions on music. Users can write reviews and compile lists of music, and other users can comment on these reviews and lists.
+MusicPanel, a clone of [Musicboard](https://musicboard.app), is a social platform for users to share and discuss their opinions on music. Users can write reviews and compile lists of music, and other users can comment on these reviews and lists.
 
 ### 1. Hosting on Heroku
 
