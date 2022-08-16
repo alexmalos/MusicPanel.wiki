@@ -22,11 +22,11 @@
 |--------------|-----------|-----------------------|
 | `id`         | integer   | not null, primary key |
 | `name`       | string    | not null              |
-| `birth_year` | string    |                       |
-| `gender`     | string    |                       |
-| `label`      | string    |                       |
-| `origin`     | string    |                       |
-| `website`    | string    |                       |
+| `birth_year` | integer   | not null              |
+| `gender`     | string    | not null              |
+| `label`      | string    | not null              |
+| `origin`     | string    | not null              |
+| `website`    | string    | not null              |
 | `created_at` | datetime  | not null              |
 | `updated_at` | datetime  | not null              |
 
@@ -40,7 +40,6 @@
 | `title`        | string    | not null                       |
 | `type`         | string    | not null                       |
 | `release_date` | string    | not null                       |
-| `track_count`  | integer   | not null                       |
 | `label`        | string    | not null                       |
 | `duration`     | string    | not null                       |
 | `explicit`     | boolean   | not null                       |
