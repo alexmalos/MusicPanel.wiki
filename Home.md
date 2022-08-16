@@ -2,7 +2,7 @@ Welcome to the MusicPanel wiki!
 
 # MusicPanel Design Documents
 
-[MusicPanel Live Link]()
+[MusicPanel Live Link](https://music-panel.herokuapp.com/#/)
 
 + [MVP List](mvp-list)
 + [Schema](schema)
